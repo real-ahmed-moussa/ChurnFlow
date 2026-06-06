@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/ahmedmoussa/Library/CloudStorage/OneDrive-McMasterUniversity/Ahmed
+  Moussa/Website/Projects/Code/6_ChurnFlow/mlruns/969077677408715767/b9b92419fd1542bda7c312a96399cfa1/artifacts
+end_time: 1780336356928
+entry_point_name: ''
+experiment_id: '969077677408715767'
+lifecycle_stage: active
+run_id: b9b92419fd1542bda7c312a96399cfa1
+run_name: logreg_baseline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780336355311
+status: 3
+tags: []
+user_id: ahmedmoussa

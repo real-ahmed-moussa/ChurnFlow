@@ -1,0 +1,26 @@
+# API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+pydantic>=2.10,<3.0
+
+# Monitoring service
+flask>=3.1,<4.0
+
+# ML
+scikit-learn>=1.6,<2.0
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+joblib>=1.4,<2.0
+
+# Experiment tracking
+mlflow>=2.20,<3.0
+
+# Drift detection
+evidently>=0.6,<1.0
+
+# HTTP (API → monitor tap)
+requests>=2.32,<3.0
+
+# Testing
+pytest>=8.3,<9.0
+httpx2>=0.28

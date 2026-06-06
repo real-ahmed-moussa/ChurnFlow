@@ -1,0 +1,11 @@
+artifact_location: file:///Users/ahmedmoussa/Library/CloudStorage/OneDrive-McMasterUniversity/Ahmed
+  Moussa/Website/Projects/Code/6_ChurnFlow/mlruns/969077677408715767/models/m-4b820169ee8a4c479a3ead5c42e52875/artifacts
+creation_timestamp: 1780336355400
+experiment_id: '969077677408715767'
+last_updated_timestamp: 1780336356926
+model_id: m-4b820169ee8a4c479a3ead5c42e52875
+model_type: null
+name: model
+source_run_id: b9b92419fd1542bda7c312a96399cfa1
+status: 2
+status_message: null
