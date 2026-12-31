@@ -147,4 +147,4 @@ docker compose up --build
  - **Recall: 78%** — share of the customers who left that the model catches
 
 ## 📝 License
-This project is shared for portfolio purposes only and may not be used for commercial purposes without permission.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use needs my permission. The dataset keeps its own license.
