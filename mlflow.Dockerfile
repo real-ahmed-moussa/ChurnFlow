@@ -2,7 +2,7 @@ FROM python:3.10.8-slim
 
 WORKDIR /app
 
-RUN pip install mlflow
+RUN pip install "mlflow>=2.20,<3.0"
 
 VOLUME ["/mlruns"]
 
