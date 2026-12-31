@@ -1,6 +1,6 @@
 # 📌 ChurnFlow: End-to-End MLOps Pipeline
 
-> A fully automated telecom churn prediction system that trains, serves, monitors for data drift, and retrains itself — all containerized and CI/CD-wired.
+> A fully automated telecom churn prediction system that trains, serves, monitors for data drift, and retrains itself — all containerized.
 
 ## 📖 Overview
  - Implements a production-grade MLOps pipeline for binary churn classification on the IBM Telco Customer Churn dataset (~7,043 customers, 19 features)
@@ -40,7 +40,6 @@ Retaining an existing telecom customer costs a fraction of acquiring a new one, 
 ✅ **Automated Retraining:** EvidentlyAI compares incoming request distributions against the training reference baseline; when dataset drift is detected, `retrain.py` fires automatically and saves a versioned model file.  
 ✅ **Full Experiment Audit:** Every training run is logged to MLflow with hyperparameters, all five evaluation metrics, confusion matrix artifact, and the serialized model — full reproducibility with no manual record-keeping.  
 ✅ **One-Command Deployment:** `docker compose up --build` starts all three services with shared volumes for data, models, and logs; no path configuration needed.  
-✅ **CI/CD Pipeline:** GitHub Actions runs the full training pipeline and pytest suite on every push to `main`, then builds all three Docker images only after tests pass.  
 
 ## ⚙️ Tech Stack
 | Technology                  | Purpose                                                         |
@@ -53,7 +52,6 @@ Retaining an existing telecom customer costs a fraction of acquiring a new one, 
 | `MLflow`                    | Experiment tracking — logs params, metrics, confusion matrix, and model artifacts per run |
 | `EvidentlyAI`               | Data drift detection comparing live request distributions against the training reference set |
 | `Docker / Docker Compose`   | Containerizes all three services and orchestrates them with shared volumes |
-| `GitHub Actions`            | CI/CD: runs training pipeline, pytest suite, and Docker builds on every push to `main` |
 | `pandas`                    | Data loading, imputation, splitting, and CSV I/O across all pipeline stages |
 | `numpy`                     | Array operations and probability handling in inference          |
 | `joblib`                    | Serialization and deserialization of model and preprocessor artifacts |
@@ -64,9 +62,6 @@ Retaining an existing telecom customer costs a fraction of acquiring a new one, 
 ## 📂 Project Structure
 <pre>
 📦 ChurnFlow
- ┣ 📂 .github
- ┃ ┗ 📂 workflows
- ┃   ┗ 📜 ci.yml
  ┣ 📂 data
  ┃ ┣ 📂 raw
  ┃ ┃ ┗ 📜 telco_customer_churn.csv
@@ -147,9 +142,9 @@ docker compose up --build
 
 ## 📊 Results
  - **Task:** Binary classification predicting customer churn on the IBM Telco Customer Churn dataset (~7,043 customers, 19 features)
- - **Accuracy: 80%** — baseline Logistic Regression model performance on the held-out test set
+ - **Accuracy: 73%** — baseline Logistic Regression model performance on the held-out test set
  - **ROC-AUC: 84%** — reflects the model's ability to rank churners above non-churners across all decision thresholds
- - **Pipeline outcome:** All five stages (ingest → feature engineering → train → serve → monitor) run end-to-end in CI on every push; all 4 pytest tests pass in under 1 second
+ - **Recall: 78%** — share of the customers who left that the model catches
 
 ## 📝 License
 This project is shared for portfolio purposes only and may not be used for commercial purposes without permission.
